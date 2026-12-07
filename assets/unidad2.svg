@@ -1,6 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="220" viewBox="0 0 300 220"><rect x="2" y="2" width="296" height="216" rx="20" fill="#eceeed" stroke="#b9c3bd" stroke-width="2" stroke-dasharray="8 6"/>
-<text x="285" y="215" text-anchor="end" font-size="150" font-weight="900" fill="#888" opacity="0.12" font-family="Arial">2</text>
-<rect x="20" y="20" width="130" height="26" rx="13" fill="#d5dbd8"/><text x="85" y="38" text-anchor="middle" font-size="13" font-weight="700" fill="#6b7670" font-family="Segoe UI,Arial,sans-serif">⏳ Próximamente</text>
-<text x="20" y="90" font-size="32" font-weight="700" fill="#7d8883" font-family="Segoe UI,Arial,sans-serif">Unidad 2</text>
-<text x="20" y="118" font-size="14" fill="#8a958f" font-family="Segoe UI,Arial,sans-serif">Lógica secuencial:</text><text x="20" y="138" font-size="14" fill="#8a958f" font-family="Segoe UI,Arial,sans-serif">flip-flops y estados</text>
-<text x="20" y="190" font-size="15" fill="#8a958f" font-family="Segoe UI,Arial,sans-serif">🔒 Aún no iniciada</text></svg>
+<h1 align="center">✅ Unidad 1 · Lógica combinacional con diseño clásico</h1>
+
+<p align="center"><b>Estado: Culminada</b> · Haz clic en una semana para ver su resumen</p>
+
+<p align="center">
+<a href="SEMANA_1.md"><img src="assets/w1.svg" width="300" alt="Semana 1"></a>
+<a href="SEMANA_2.md"><img src="assets/w2.svg" width="300" alt="Semana 2"></a>
+</p>
+<p align="center">
+<a href="SEMANA_3.md"><img src="assets/w3.svg" width="300" alt="Semana 3"></a>
+<a href="SEMANA_4.md"><img src="assets/w4.svg" width="300" alt="Semana 4"></a>
+</p>
+
+---
+
+## 🧭 Temas de la unidad
+
+| Semana | Tema | Idea clave |
+|:---:|:---|:---|
+| 1 | [Sistemas numéricos, códigos y compuertas](SEMANA_1.md) | Todo se representa con 0 y 1 |
+| 2 | [Álgebra de Boole y formas canónicas](SEMANA_2.md) | Un circuito y una expresión son lo mismo |
+| 3 | [Mapas de Karnaugh, indiferentes y NAND/NOR](SEMANA_3.md) | Simplificar ahorra hardware |
+| 4 | [Circuitos aritméticos](SEMANA_4.md) | Un circuito que suma y resta (base de la ALU) |
+
+> 🔗 **Ruta de la unidad:** bits → compuertas → expresiones booleanas → simplificación → circuitos que calculan.
+
+---
+<div align="center">
+
+ &nbsp;&nbsp;|&nbsp;&nbsp; [🏠 Inicio](README.md) &nbsp;&nbsp;|&nbsp;&nbsp; [Semana 1 ➡️](SEMANA_1.md)
+
+</div>
